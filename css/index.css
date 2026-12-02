@@ -139,13 +139,17 @@ list-style-type: none;}
     padding: 15px;
     text-align: center;
 }
+ #projects-container{
+    display: grid;
+grid-template-columns: auto auto;
+margin-top:5%;
+
+border-style: double;
+
+ }
 
 #projects{
-display: flex;
-flex-direction: row;
-border-style: double;
-margin-top:10% ;
-background-color: rgba(214, 109, 163, 0.521);
+
 width: 100%;
 height: 50%;
 
@@ -160,11 +164,33 @@ height: 50%;
 font-size: 75px;
 text-align: center;
 padding: 17px;
-margin-left: 25%;
+margin-left: 30%;
 font-family: "Redaction 70", serif;
 }
 
+#projects ul{
+display: flex;
+flex-direction:row;
+flex-wrap: wrap;
+justify-content: space-evenly;
+padding-bottom:5px;
+width: 95%;
+height: 200px;  
 
+text-align: center;
+}
+#projects li{
+    margin: 10px;
+    padding: 10px;
+    list-style-type:none;
+    border-style: groove;
+    border-color: #45ed64;
+    border-radius: 25px;
+    width: 110px;
+    height: 40px;
+    background-color: #d33084;
+    
+}
 
 #connect {
 display: flex;
