@@ -1,0 +1,34 @@
+body{
+    background: #edcae4;
+background: radial-gradient(circle,rgba(237, 202, 228, 1) 0%, rgba(207, 169, 214, 1) 51%, rgba(255, 253, 214, 1) 89%);
+}
+header{
+   
+    color: rgba(0, 0, 0, 0.5);
+    text-decoration: none;
+    
+}
+header h1{
+    font-family: "Redaction 50", serif;
+    text-align: center;
+    font-size: 25px;
+    color: white;
+}
+header li{
+    text-decoration: none;
+    color: white;
+    list-style-type: none;
+}
+#gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+    padding: 1.5rem;
+}
+
+#gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    background: white;
+}
