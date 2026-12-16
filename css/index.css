@@ -326,7 +326,7 @@ word-wrap: break-word;
 }
 #messages li{
     background-color:#d66da3ab;
-    width: 100px;
+  width: 100px;
     height: 70px;
     border-radius: 25px;
     text-align: center;
