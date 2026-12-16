@@ -3,7 +3,7 @@
     <head>
         <title>Digital Gallery</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Digital Gallery using Artic by Miya Simms">
+        <meta name="description" content="Digital Gallery using Met museum API by Miya Simms">
        
           <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,6 +27,10 @@
         </h1>
       <p ><a href="/index.html">Back to Portfolio</a></p>
     </header>
+    <nav> 
+        <button id="art-btn">Artworks</button>
+        <button id="dept-btn">Departments</button>
+    </nav>
     <section id="gallery">
     <div class="wide"></div>
     <div class="tall"></div>
@@ -34,6 +38,8 @@
     <div class="tall"></div> 
     <div class="wide"></div> 
     <div class="tall"></div> 
+    </section>
+    <section id="departments" hidden>
     </section>
     <script src="/js/api-page.js"></script>
     </body>
