@@ -78,4 +78,4 @@ async function seeDepartments(){
 
 document.querySelector("#art-btn").addEventListener("click", seeArtworks);
 document.querySelector("#dept-btn").addEventListener("click", seeDepartments);
-seeArtworks();seeDepartments();
+seeArtworks();

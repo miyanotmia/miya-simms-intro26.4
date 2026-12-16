@@ -1,8 +1,7 @@
 
-[hidden] {
+[hidden]  {
     display: none;
-    !important;
-    }
+}
 
 body{
     background: #edcae4;
@@ -14,8 +13,22 @@ header{
     text-decoration: none;
     background-color: rgba(214, 109, 163, 0.521);
     padding: 10px;
-    height: 10px;
+    height: 25px;
 }
+header p{
+    font-family:'Lekton', monospace;
+    background-color: rgba(214, 109, 163, 0.521);
+    width: 95px;
+    height: 25px;
+    border-radius: 25px;
+    border-style: groove;
+    border-width: 2px;
+    border-color: #990579;
+    font-weight:bold;
+    padding : 10px;
+    text-align: center;
+}
+
 header h1{
     font-family: "Redaction 50", serif;
     text-align: center;
@@ -42,6 +55,19 @@ header li{
     width: 100%;
     height: 280px;
     object-fit: contain;
-   
     border-radius: 50px;
+}
+
+button {
+    background-color: #d66da3;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 90px 2px;
+    border-radius: 12px;
+    
 }
