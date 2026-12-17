@@ -1,5 +1,4 @@
-/*Notes:
-11/6 -- fix projects border color and alignment. Change the connect graphics in size and layout. Change paragraph font style and size.*/
+
 body { 
  background: #45ed64;
 background: radial-gradient(circle,rgba(69, 237, 100, 1) 0%, rgb(25, 77, 209)55%, rgba(23, 20, 20, 1) 82%);
@@ -323,6 +322,12 @@ word-wrap: break-word;
     font-family: 'Redaction 50',serif;
     font-size: 30px;
     text-align: center;
+}
+#messages ul{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
 }
 #messages li{
     background-color:#d66da3ab;

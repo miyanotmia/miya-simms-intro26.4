@@ -1,5 +1,3 @@
-// use the metmuseum API to fetch a list of artworks and display them in a gallery.
-//rewrite code using info from https://metmuseum.github.io/ 
 
 const  baseUrl = "https://collectionapi.metmuseum.org/public/collection/v1";
 const gallery = document.querySelector("#gallery");
